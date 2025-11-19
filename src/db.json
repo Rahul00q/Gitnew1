@@ -1,0 +1,58 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Shoes",
+      "brand": "Puma",
+      "category": "womens",
+      "price": 20000,
+      "images": "http://res.cloudinary.com/dowj1mbzj/image/upload/v1758016948/e64qafzw4kuoysx4bxzp.jpg"
+    },
+    {
+      "id": "6971",
+      "name": "Rahulmeena",
+      "brand": "Adidas",
+      "category": "female",
+      "price": "2345",
+      "image": "http://res.cloudinary.com/dowj1mbzj/image/upload/v1758016948/e64qafzw4kuoysx4bxzp.jpg"
+    },
+    {
+      "id": "af31",
+      "name": "puma",
+      "brand": "Highlander",
+      "category": "male",
+      "price": "5000",
+      "image": "http://res.cloudinary.com/dowj1mbzj/image/upload/v1758020293/nfclwdbyve2xuqam0xnz.jpg"
+    },
+    {
+      "id": "8a17",
+      "name": "meera",
+      "brand": "Highlander",
+      "category": "male",
+      "price": "1000",
+      "image": "http://res.cloudinary.com/dowj1mbzj/image/upload/v1758030825/nigpgnldpt8zrzxlm6xr.jpg"
+    },
+    {
+      "id": "e9b1",
+      "name": "meera",
+      "brand": "Highlander",
+      "category": "male",
+      "price": "1000",
+      "image": "http://res.cloudinary.com/dowj1mbzj/image/upload/v1758030838/sgo6qghuwlk9mmrfq6ud.jpg"
+    }
+  ],
+  "admin": [
+    {
+      "id": "1",
+      "adminname": "ADMIN",
+      "adminid": "admin@gmail.com",
+      "password": "admin123"
+    },
+    {
+      "id": "1",
+      "adminname": "Raj",
+      "adminid": "rm9691061256@gmail.com",
+      "password": "raj123"
+    }
+  ]
+}
